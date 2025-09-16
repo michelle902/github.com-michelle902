@@ -22,7 +22,3 @@ Hello, I'm **Michelle Monareng**, a second-year student pursuing a three-year IT
 
 ---
 
-## 📊 GitHub Stats
-![Michell's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourUsername&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUsername&layout=compact&theme=radical)
