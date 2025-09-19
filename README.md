@@ -1,5 +1,5 @@
 # 👋 About Me
-Hello, I'm **Michelle Monareng**, a second-year student pursuing a three-year IT programme with a focus on **Web Development**, aspiring to become a **Software Developer**. I have a keen interest in exploring **Artificial Intelligence** and **Data Science**, driven by a passion for blending creativity with programming. I thrive on learning emerging technologies and am eager to carve out my niche within the dynamic tech industry. As I continue to hone my skills, I'm excited about the opportunities to merge innovation with technical expertise and contribute meaningfully in the world of technology.
+Hello, I'm **Michelle Monareng**, a second-year student pursuing a three-year IT programme with a focus on **Software Development**, aspiring to become a **Software Developer**. I also have a keen interest in exploring **Artificial Intelligence** and **Data Science**, driven by a passion for blending creativity with programming. I thrive on learning emerging technologies and am eager to carve out my niche within the dynamic tech industry. As I continue to hone my skills, I'm excited about the opportunities to merge innovation with technical expertise and contribute meaningfully in the world of technology.
 
 ---
 
